@@ -1,1 +1,1 @@
-Bookmarks for you (B4U) user guide and installation manual 
+Bookmarks for you (B4U) installation and user guide manual 
